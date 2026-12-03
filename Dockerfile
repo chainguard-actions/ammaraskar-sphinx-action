@@ -1,4 +1,4 @@
-FROM python:3-slim@sha256:d7a925f9eb9639a93e455b9f12c167569358818c0f62b51b88edbc8fcf34c421 # 3-slim
+FROM python:3-slim@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
 
 LABEL "maintainer"="Ammar Askar <ammar@ammaraskar.com>"
 
